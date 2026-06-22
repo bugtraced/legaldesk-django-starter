@@ -3948,14 +3948,14 @@ typing-extensions = ">=4.7.1"
 
 [[package]]
 name = "schemathesis"
-version = "4.21.0"
+version = "4.21.6"
 description = "Adaptive API testing for OpenAPI and GraphQL"
 optional = false
 python-versions = ">=3.10"
 groups = ["dev"]
 files = [
-    {file = "schemathesis-4.21.0-py3-none-any.whl", hash = "sha256:b9ff765ff5c1c5a47a6503a23e5b5882ddea3019eda463c05ca11c4390423de8"},
-    {file = "schemathesis-4.21.0.tar.gz", hash = "sha256:38228318f94024cd1186b632761a2eaef21a4b22db73b6dbddd59cccb92643bb"},
+    {file = "schemathesis-4.21.6-py3-none-any.whl", hash = "sha256:82c1716048b510e4064d6308fa341c8e5165a5f90390c5729f99cc923283ab0e"},
+    {file = "schemathesis-4.21.6.tar.gz", hash = "sha256:0c21142c91e7b189a0b89ad8a5152b4b3071b707463d4f454f2a1ad1c0505bae"},
 ]
 
 [package.dependencies]
@@ -4624,4 +4624,4 @@ dev = ["doc8", "flake8", "flake8-import-order", "rstcheck[sphinx]", "ruff", "sph
 [metadata]
 lock-version = "2.1"
 python-versions = "==3.13.13"
-content-hash = "08d8eab5f9b8f73041f4f4abc45d726e0f32d04ee6970188e4c910e0a25fdca3"
+content-hash = "534d900bc1927bd4ff2ca427e9dfa53874bc93ddd383ad3cc214adc7948f5a82"
